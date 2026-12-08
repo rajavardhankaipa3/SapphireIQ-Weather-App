@@ -30,24 +30,24 @@ A weather application that allows users to search for a city and view its weathe
 
 Day 3 – React and Material UI Integration
 
-Objective
-Configure React using Vite and integrate Material UI components into the Weather Application.
+Objective:
+-Configure React using Vite and integrate Material UI components into the Weather Application.
 
-Implementation
-Created a React application using Vite.
-Installed Material UI and Emotion dependencies.
-Installed Material UI icons.
-Removed the default React interface.
-Created the application heading using Typography.
-Implemented Material UI buttons.
-Integrated Delete and Send icons.
-Created a reusable ButtonTest component.
-Generated production build files.
+Implementation:
+-Created a React application using Vite.
+-Installed Material UI and Emotion dependencies.
+-Installed Material UI icons.
+-Removed the default React interface.
+-Created the application heading using Typography.
+-Implemented Material UI buttons.
+-Integrated Delete and Send icons.
+-Created a reusable ButtonTest component.
+-Generated production build files.
 
-Technologies Used
-React.js
-Vite
-Material UI
-Emotion
-JavaScript
-CSS
+Technologies Used:
+-React.js
+-Vite
+-Material UI
+-Emotion
+-JavaScript
+-CSS
