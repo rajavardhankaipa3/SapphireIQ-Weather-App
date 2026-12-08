@@ -28,7 +28,26 @@ A weather application that allows users to search for a city and view its weathe
 - Designed the footer.
 - Tested the webpage in the browser.
 
-## Current Status
-The basic HTML structure and CSS design are completed. The application currently displays static weather information. Dynamic functionality and API integration will be implemented later.
+Day 3 – React and Material UI Integration
 
-## Screenshots
+Objective
+Configure React using Vite and integrate Material UI components into the Weather Application.
+
+Implementation
+Created a React application using Vite.
+Installed Material UI and Emotion dependencies.
+Installed Material UI icons.
+Removed the default React interface.
+Created the application heading using Typography.
+Implemented Material UI buttons.
+Integrated Delete and Send icons.
+Created a reusable ButtonTest component.
+Generated production build files.
+
+Technologies Used
+React.js
+Vite
+Material UI
+Emotion
+JavaScript
+CSS
