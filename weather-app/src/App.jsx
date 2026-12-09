@@ -1,27 +1,18 @@
-import { Container, Typography } from "@mui/material";
-import ButtonTest from "./components/ButtonTest";
 import "./App.css";
-
-function App() {
+import {Typography} from "@mui/material";
+import ButtonTest from "./components/ButtonTest";
+function App()
+{
   return (
-    <Container maxWidth="sm" className="app">
-      <Typography
-        variant="h3"
-        component="h1"
-        color="primary"
-        fontWeight="bold"
-        gutterBottom
-      >
+    <div className="app">
+      <Typography variant="h3" color="primary">
         Weather Application
       </Typography>
-
       <Typography variant="subtitle1" color="text.secondary">
         Get weather information for any city
       </Typography>
-
       <ButtonTest />
-    </Container>
+    </div>
   );
 }
-
 export default App;
