@@ -1,6 +1,6 @@
 import "./App.css";
 import {Typography} from "@mui/material";
-import ButtonTest from "./components/ButtonTest";
+import SearchBox from "./components/SearchBox";
 function App()
 {
   return (
@@ -11,7 +11,7 @@ function App()
       <Typography variant="subtitle1" color="text.secondary">
         Get weather information for any city
       </Typography>
-      <ButtonTest />
+      <SearchBox />
     </div>
   );
 }
