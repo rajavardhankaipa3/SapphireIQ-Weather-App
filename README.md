@@ -51,3 +51,53 @@ Configure React using Vite and integrate Material UI components into the Weather
 - Emotion
 - JavaScript
 - CSS
+
+## Day 4 – SearchBox Component and Input Validation
+
+### Objective
+To develop a city search component using React and Material UI with form handling and input validation.
+
+### Concepts Learned
+- React functional components
+- Material UI TextField and Button
+- React useState Hook
+- Controlled components
+- onChange event handling
+- onSubmit event handling
+- preventDefault() method
+- JavaScript trim() method
+- Input validation
+- Dynamic error messages
+
+### Features Implemented
+- City name input field
+- Search button
+- Dynamic state management
+- Form submission without page reload
+- Empty input validation
+- Whitespace validation
+- Minimum two-character validation
+- Error messages using Material UI helperText
+- Automatic clearing of error messages when typing
+
+### Files Created and Modified
+| File | Description |
+|---|---|
+| src/components/SearchBox.jsx | City search form and validation |
+| src/App.jsx | SearchBox component integration |
+
+### Technologies Used
+- React.js
+- JavaScript
+- Material UI
+- CSS
+- Vite
+
+### Learning Outcome
+Learned how to manage React state, handle user input, submit forms and implement input validation using Material UI components.
+
+### Current Status
+- SearchBox implementation: Covered
+- Input validation: Covered
+- Testing and production build: Awaiting verification
+- Weather API integration: Pending
