@@ -101,3 +101,33 @@ Learned how to manage React state, handle user input, submit forms and implement
 - Input validation: Covered
 - Testing and production build: Awaiting verification
 - Weather API integration: Pending
+
+## Day 5 – OpenWeatherMap API Integration
+
+### Concepts Learned
+- REST API and JSON
+- Fetch API
+- Async and await
+- Environment variables
+- Error handling using try, catch and finally
+- Loading state and conditional rendering
+
+### Features Implemented
+- OpenWeatherMap API integration
+- City-based weather search
+- Weather data extraction
+- Input validation
+- Invalid city error handling
+- API authentication error handling
+- Network error handling
+- Loading state management
+
+### Testing Results
+- Practical test cases: 8/8 passed
+- Lint warnings: 0
+- Lint errors: 0
+- Production build: Successful
+- Screenshots captured: 5
+
+### Status
+Day 5 implementation and testing completed.
